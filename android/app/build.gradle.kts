@@ -5,7 +5,7 @@ plugins {
 }
 
 android {
-    namespace = "id.ac.agrisense.agrisense_mobile_707012400086"
+    namespace = "id.ac.telkomuniversity.ikapi_jabar_707012400086"
     compileSdk = flutter.compileSdkVersion
     ndkVersion = flutter.ndkVersion
 
@@ -16,7 +16,7 @@ android {
 
     defaultConfig {
         // TODO: Specify your own unique Application ID (https://developer.android.com/studio/build/application-id.html).
-        applicationId = "id.ac.agrisense.agrisense_mobile_707012400086"
+        applicationId = "id.ac.telkomuniversity.ikapi_jabar_707012400086"
         // You can update the following values to match your application needs.
         // For more information, see: https://flutter.dev/to/review-gradle-config.
         minSdk = flutter.minSdkVersion

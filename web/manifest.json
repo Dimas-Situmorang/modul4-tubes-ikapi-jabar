@@ -1,11 +1,11 @@
 {
-    "name": "agrisense_mobile_707012400086",
-    "short_name": "agrisense_mobile_707012400086",
+    "name": "IKAPI Store Jawa Barat",
+    "short_name": "IKAPI Store Jawa Barat",
     "start_url": ".",
     "display": "standalone",
-    "background_color": "#0175C2",
-    "theme_color": "#0175C2",
-    "description": "A new Flutter project.",
+    "background_color": "#673DE6",
+    "theme_color": "#673DE6",
+    "description": "Katalog e-book demonstrasi IKAPI Jawa Barat.",
     "orientation": "portrait-primary",
     "prefer_related_applications": false,
     "icons": [
