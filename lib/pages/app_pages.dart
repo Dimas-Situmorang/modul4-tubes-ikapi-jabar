@@ -182,7 +182,8 @@ class CheckoutPage extends StatefulWidget {
 }
 
 class _CheckoutPageState extends State<CheckoutPage> {
-  final nama = TextEditingController(), email = TextEditingController();
+  final nama = TextEditingController(text: 'Pembaca Contoh');
+  final email = TextEditingController(text: 'pembaca@example.com');
   bool consent = false, loading = false;
   String payment = 'Transfer Bank';
   @override
@@ -222,6 +223,11 @@ class _CheckoutPageState extends State<CheckoutPage> {
           style: const TextStyle(fontWeight: FontWeight.bold, fontSize: 19),
         ),
         Text(rupiah(widget.book.price)),
+        const SizedBox(height: 4),
+        const Text(
+          'Data contoh; nama dan email dapat diubah.',
+          style: TextStyle(color: Color(0xff62636b), fontSize: 12),
+        ),
         const SizedBox(height: 14),
         TextField(
           controller: nama,
